@@ -1,0 +1,3 @@
+[![make.fun competition](https://make.fun/badge/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39.svg)](https://make.fun/bounty/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39)
+[![make.fun rank](https://make.fun/badge/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39/PandiChang/group-chat-1203/rank.svg)](https://make.fun/bounty/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39/leaderboard)
+[![make.fun reward](https://make.fun/badge/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39/PandiChang/group-chat-1203/reward.svg)](https://make.fun/bounty/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39)
